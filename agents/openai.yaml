@@ -1,0 +1,4 @@
+interface:
+  display_name: "Barrage Cut"
+  short_description: "Turn a near miss into a beat-synced reveal"
+  default_prompt: "Use $barrage-cut to turn my footage into a rush of motion, a quiet near miss, and a beat-synced reveal."

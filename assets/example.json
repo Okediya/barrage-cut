@@ -1,0 +1,31 @@
+{
+  "duration": 26.04,
+  "fps": "60000/1001",
+  "size": "1080x1080",
+  "media": {},
+  "shots": [
+    {"start": 0.00, "id": "arena", "cut": "hard", "action": "Frame a lone subject across a long empty lane. Ease inward.", "sound": "Establish pulse"},
+    {"start": 1.55, "id": "gather", "cut": "hard", "action": "Form a dense cluster over the subject.", "sound": "Tight ticks"},
+    {"start": 2.22, "id": "launch", "cut": "hard", "action": "Pull the cluster into a curved stream.", "sound": "First downbeat"},
+    {"start": 4.44, "id": "approach", "cut": "hard", "action": "Track the advancing front toward the barrier.", "sound": "Pressure builds"},
+    {"start": 6.67, "id": "contact", "cut": "flare", "span": 0.19, "action": "Cross the barrier in a burst of light. Ride between trails.", "sound": "Metallic hit"},
+    {"start": 8.89, "id": "reverse", "cut": "hard", "action": "Reverse the line of travel. Send the stream back around the subject.", "sound": "Shift the rush across the field"},
+    {"start": 11.56, "id": "miss", "cut": "hard", "action": "Thin to a few stragglers. Keep the subject untouched.", "sound": "Pull the score down"},
+    {"start": 12.53, "id": "alone", "cut": "hard", "action": "Leave one clear silhouette.", "sound": "Brief air"},
+    {"start": 12.80, "id": "witness", "cut": "tiles", "span": 0.70, "action": "Foreshadow the next shot in offset tiles. Flash into a held reaction.", "sound": "Give the first voice space"},
+    {"start": 16.22, "id": "detail", "cut": "flare", "span": 0.42, "action": "Jump to an extreme detail on the reply.", "sound": "Answer begins"},
+    {"start": 16.78, "id": "portrait", "cut": "spokes", "span": 0.46, "action": "Open alternating wedges into a dark portrait.", "sound": "Short sweep"},
+    {"start": 17.32, "id": "orbit", "cut": "portal", "span": 0.46, "center": [0.64, 0.62], "action": "Dive through a round detail into the silhouette and its orbit.", "sound": "Suction to low hit"},
+    {"start": 18.30, "id": "punch", "cut": "hard", "action": "Push abruptly toward the silhouette.", "sound": "Accent"},
+    {"start": 18.55, "id": "split", "cut": "flare", "span": 0.23, "action": "Match the silhouette to a split-lit front view.", "sound": "Bright attack"},
+    {"start": 19.05, "id": "amber", "cut": "tiles", "span": 0.52, "action": "Insert a warm close-up. Let it replace the cold image.", "sound": "Sub-beat pickup"},
+    {"start": 19.75, "id": "horizon", "cut": "column", "span": 0.53, "action": "Expand a narrow central panel to a distant horizon.", "sound": "Open the field"},
+    {"start": 20.80, "id": "spiral", "cut": "hard", "action": "Punch into a rotating detail.", "sound": "Second voice builds"},
+    {"start": 21.78, "id": "echo", "cut": "hard", "action": "Recall the earlier witness framing.", "sound": "Final stressed word"},
+    {"start": 22.25, "id": "return", "cut": "rise", "span": 0.48, "action": "Lift the split portrait from the bottom into a flare.", "sound": "Beat takes over"},
+    {"start": 23.18, "id": "eyes", "cut": "hard", "action": "Crop tight to the identifying detail.", "sound": "One sharp hit"},
+    {"start": 23.75, "id": "hero", "cut": "square", "span": 0.38, "action": "Pop a central square into a full backlit pose.", "sound": "Strongest visual accent"},
+    {"start": 24.90, "id": "outline", "cut": "hard", "action": "Reduce the pose to a warm, high-key contour.", "sound": "Release"},
+    {"start": 25.48, "id": "out", "cut": "iris", "span": 0.31, "action": "Close a pale iris to charcoal and hold.", "sound": "Let the tail decay"}
+  ]
+}
